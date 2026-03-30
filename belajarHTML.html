@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Halaman belajar HTML dasar tentang Tag Meta dan Head.">
+    <meta name="keywords" content="belajar html, pemula, tag head, meta tag">
+    <meta name="author" content="Nama Kamu">
+    <meta name="robots" content="index, follow">
+
+    <title>Latihan HTML Lengkap - STIKOM PGRI Banyuwangi</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        section {
+            margin-bottom: 30px;
+            padding: 15px;
+            border-bottom: 1px solid #ccc;
+        }
+    </style>
+
+    <script>
+        console.log("Halo! Kode JavaScript di dalam head berhasil dimuat.");
+    </script>
+</head>
+
+<body>
+    <h1>Belajar HTML H1</h1>
+    <h2>Heading 2</h2>
+    <h3>Heading 3</h3>
+
+    <h1><b>Mahasiswa STIKOM PGRI Banyuwangi Belajar Desain Web</b></h1>
+
+    <p><strong>Belajar HTML</strong></p>
+    <p><i>Membuat teks miring (italic)</i></p>
+    <p><em>Teks dengan penekanan</em></p>
+    <p><mark>Membuat teks yang diberi latar belakang / highlight</mark></p>
+    <p><small>Membuat teks berukuran kecil</small></p>
+    <p><del>Membuat teks yang dicoret</del></p>
+    <p><ins>Membuat teks yang bergaris bawah</ins></p>
+    <p><sub>Membuat teks yang berada dibawah garis / teks subscript</sub></p>
+    <p><sup>Membuat teks yang berada diatas garis / teks superscript</sup></p>
+    <p><code>Menampilkan kode komputer</code></p>
+    <p><pre>Teks pre-formatted (mempertahankan spasi)</pre></p>
+    <p><kbd>Input keyboard</kbd></p>
+    <p><var>Variabel dalam konteks pemrograman</var></p>
+    <p><samp>Output dari program komputer</samp></p>
+
+    <hr>
+
+    <h1>Bab 4. Taglist</h1>
+    <h2>1. Unordered List</h2>
+    <ul>
+        <li>Apel</li>
+        <li>Mangga</li>
+        <li>Jeruk</li>
+    </ul>
+
+    <h2>2. Ordered List</h2>
+    <ol>
+        <li>Item satu</li>
+        <li>Item dua</li>
+        <li>Item tiga</li>
+    </ol>
+
+    <h2>3. Definition List</h2>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Bahasa untuk membuat website</dd>
+        <dt>CSS</dt>
+        <dd>Bahasa untuk mengatur tampilan website</dd>
+    </dl>
+    
+    <hr>
+
+    <h2>BAB 5. Link dan Navigasi</h2>
+    <p><a href="https://google.com" target="_blank">Buka Google</a></p>
+    <p><a href="#section">Link ke Bagian Halaman</a></p>
+    <p><a href="mailto:email@example.com">Kirim Email</a></p>
+
+    <hr>
+
+    <h2>BAB 6. Tabel</h2>
+    <table border="1">
+        <caption>Data Mahasiswa</caption>
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>Jurusan</th>
+                <th>Umur</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ani</td>
+                <td>Informatika</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Jeni</td>
+                <td>Informatika</td>
+                <td>21</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Jumlah Mahasiswa: 2</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <hr>
+
+    <h2>BAB 7. Form dan Input</h2>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Form Data Diri</legend>
+
+            <p>
+                <label>Nama:</label><br>
+                <input type="text" placeholder="Masukkan nama">
+            </p>
+
+            <p>
+                <label>Email:</label><br>
+                <input type="email" placeholder=" Masukkan email">
+            </p>
+
+            <p>
+                <label>Password:</label><br>
+                <input type="password" name="password">
+            </p>
+
+            <p>
+                <label>Tanggal Lahir:</label><br>
+                <input type="date" value="2026-03-29">
+            </p>
+
+            <p>
+                <label>Jenis Kelamin:</label><br>
+                <input type="radio" name="jk"> Laki-laki
+                <input type="radio" name="jk"> Perempuan
+            </p>
+
+            <p>
+                <label>Hobi:</label><br>
+                <input type="checkbox"> Membaca
+                <input type="checkbox"> Gaming
+                <input type="checkbox"> Traveling
+            </p>
+
+            <p>
+                <label>Kota:</label><br>
+                <select>
+                    <option>Jakarta</option>
+                    <option>Surabaya</option>
+                    <option>Bandung</option>
+                </select>
+            </p>
+
+            <p>
+                <label>Pesan:</label><br>
+                <textarea rows="4" cols="30"></textarea>
+            </p>
+
+            <p>
+                <button type="submit">Kirim</button>
+            </p>
+        </fieldset>
+    </form>
+
+    <hr>
+
+    <h2>Bab 8. Tag Media</h2>
+    <h3>8.1 Tag Gambar</h3>
+    <h4>Contoh gambar Standar</h4>
+    <img src="./logo.jpg" alt="Logo STIKOM PGRI Banyuwangi" width="200">
+
+    <h4>Contoh Gambar dengan Caption</h4>
+    <figure>
+        <img src="image.jpg" alt="Ilustrasi Materi" width="300">
+        <figcaption>Judul: Ini adalah contoh gambar dengan caption</figcaption>
+    </figure>
+
+    <h3>8.2 Tag Audio dan Video</h3>
+    <p>
+        <audio controls>
+            <source src="musik.mp3" type="audio/mpeg">
+            <source src="musik.ogg" type="audio/ogg">
+            Browser kamu tidak mendukung tag audio
+        </audio>
+    </p>
+    <p>
+        <video width="640" controls>
+            <source src="file.mp4" type="video/mp4">
+            <track src="subs.vtt" kind="subtitles" srclang="id" label="Bahasa Indonesia">
+            Browser kamu tidak mendukung tag video
+        </video>
+    </p>
+
+    <hr>
+
+    <h2>Bab 9. Tag Meta dan Head (Demo)</h2>
+    <h1>Selamat Datang di Pembelajaran Bab 9</h1>
+    <p>Coba klik kanan pada halaman ini saat dibuka di browser, lalu pilih <strong>"View Page Source"</strong>. Kamu akan melihat semua kode yang kita tulis di bagian head tadi!</p>
+
+    <noscript>
+        <div style="color: red; font-weight: bold;">
+            Perhatian: JavaScript di browser Anda dinonaktifkan. Beberapa fitur mungkin tidak berjalan dengan baik.
+        </div>
+    </noscript>
+
+    <hr>
+
+    <h2>BAB 10: Tag Khusus dan Advanced</h2>
+
+    <section>
+        <h3>10.1 Tag untuk Konten Interaktif</h3>
+        <details>
+            <summary>Klik di sini untuk melihat info rahasia</summary>
+            <p>Ini adalah konten tersembunyi yang baru muncul saat kamu mengkliknya!</p>
+        </details>
+        <br>
+        <p>Progres Belajar HTML: 
+            <progress value="70" max="100">70%</progress>
+        </p>
+        <p>Level Semangat: 
+            <meter value="6" min="0" max="10">6 dari 10</meter>
+        </p>
+    </section>
+
+    <section>
+        <h3>10.2 Tag untuk Data dan Kutipan</h3>
+        <p>Kata pepatah bijak:</p>
+        <blockquote cite="https://kutipan.com">
+            "Belajar koding itu butuh kesabaran, jangan buru-buru yang penting paham polanya."
+        </blockquote>
+        <p>Dia berkata, <q>Fokus saja pada satu materi dulu.</q></p>
+        <p>Saat ini kita sedang belajar bahasa <abbr title="HyperText Markup Language">HTML</abbr> versi terbaru.</p>
+        <address>
+            Ditulis oleh: Nama Kamu<br>
+            Kontak: <a href="mailto:kamu@email.com">kamu@email.com</a>
+        </address>
+        <p>Materi ini dipelajari pada <time datetime="2026-03-30">30 Maret 2026</time>.</p>
+    </section>
+
+    <section>
+        <h3>10.3 Tag untuk Teks Khusus</h3>
+        <p>Tulisan Terbalik: <bdo dir="rtl">Ini teks terbalik</bdo></p>
+        <p>Membaca karakter Kanji: 
+            <ruby>
+                漢 <rt>かん</rt>
+                字 <rt>じ</rt>
+            </ruby>
+        </p>
+        <p>IniAdalahTeksYangSangatPanjangSekaliDanBisaDipotong<wbr>DiSiniJikaLayarKecil.</p>
+    </section>
+
+</body>
+</html>
